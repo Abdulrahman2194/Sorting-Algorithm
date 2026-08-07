@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorting Visualizer | Visualizer</title>
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/pages.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <div class="container nav-bar">
+          <a class="brand" href="./index.html">Sorting Visualizer</a>
+          <nav aria-label="Primary navigation" class="main-nav">
+            <a href="./index.html" class="nav-link">Home</a>
+            <a href="./visualizer.html" class="nav-link active">Visualizer</a>
+            <a href="./compare.html" class="nav-link">Compare</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="container page-content">
+        <section class="panel-grid" aria-label="Visualizer controls">
+          <div class="card control-card">
+            <div class="card-header">
+              <h1>Visualizer</h1>
+              <p class="muted">Select an algorithm and watch it animate.</p>
+            </div>
+
+            <div class="form-grid">
+              <label class="form-field">
+                <span>Algorithm</span>
+                <select id="algorithm-select" aria-label="Select sorting algorithm"></select>
+              </label>
+
+              <label class="form-field">
+                <span>Array size</span>
+                <input id="array-size" type="range" min="8" max="32" value="18" />
+              </label>
+
+              <label class="form-field">
+                <span>Animation speed</span>
+                <input id="speed-control" type="range" min="20" max="300" value="120" />
+              </label>
+            </div>
+
+            <div class="button-row">
+              <button class="button button-primary" id="generate-btn">Generate Array</button>
+              <button class="button button-secondary" id="start-btn">Start</button>
+              <button class="button button-secondary" id="pause-btn">Pause</button>
+              <button class="button button-secondary" id="resume-btn">Resume</button>
+              <button class="button button-danger" id="reset-btn">Reset</button>
+            </div>
+          </div>
+
+          <aside class="card metrics-card" aria-live="polite">
+            <div class="card-header">
+              <h2>Statistics</h2>
+            </div>
+            <ul class="stats-list">
+              <li><span>Comparisons</span><strong id="comparisons-stat">0</strong></li>
+              <li><span>Swaps</span><strong id="swaps-stat">0</strong></li>
+              <li><span>Elapsed Time</span><strong id="time-stat">0.0s</strong></li>
+              <li><span>Status</span><strong id="status-stat">Ready</strong></li>
+            </ul>
+          </aside>
+        </section>
+
+        <section class="card visual-card">
+          <div class="visualizer-panel" id="bar-chart" aria-label="Sorting bars visualizer"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-content">
+          <p>Sorting Visualizer • Built with semantic HTML, CSS, and vanilla JavaScript</p>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="./js/pages/visualizer.js"></script>
+  </body>
+</html>

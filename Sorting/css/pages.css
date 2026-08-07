@@ -1,0 +1,126 @@
+.hero-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-6);
+}
+
+.hero-actions {
+  display: flex;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+}
+
+.dashboard-grid,
+.panel-grid,
+.compare-layout {
+  display: grid;
+  gap: var(--space-5);
+}
+
+.dashboard-grid {
+  margin-top: var(--space-6);
+}
+
+.section-heading {
+  margin-bottom: var(--space-2);
+}
+
+.card-grid {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.algorithm-card {
+  padding: var(--space-4);
+  display: grid;
+  gap: var(--space-3);
+}
+
+.algorithm-card h3,
+.panel-heading h2,
+.card-header h1,
+.card-header h2 {
+  margin: 0;
+}
+
+.algorithm-card p,
+.panel-heading p,
+.card-header p {
+  margin: 0;
+}
+
+.panel-grid {
+  grid-template-columns: 1.3fr 0.9fr;
+  align-items: start;
+}
+
+.compare-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.compare-layout {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.visualizer-panel,
+.comparison-bars {
+  width: 100%;
+  height: clamp(260px, 42vh, 420px);
+  min-height: 260px;
+  display: flex;
+  align-items: flex-end;
+  gap: 0.35rem;
+  padding-top: var(--space-4);
+  overflow: hidden;
+}
+
+.bar {
+  flex: 1 1 0;
+  min-width: 8px;
+  max-width: 100%;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  background: var(--color-bar);
+  transition: height var(--transition-speed) ease, background var(--transition-speed) ease, transform var(--transition-speed) ease;
+}
+
+.bar.default {
+  background: var(--color-bar);
+}
+
+.bar.comparing {
+  background: var(--color-warning);
+}
+
+.bar.swapping {
+  background: var(--color-danger);
+}
+
+.bar.pivot {
+  background: var(--color-bar-alt);
+}
+
+.bar.sorted {
+  background: var(--color-success);
+}
+
+@media (max-width: 840px) {
+  .hero-card,
+  .panel-grid,
+  .compare-layout,
+  .compare-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-card {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bar,
+  .button,
+  .nav-link {
+    transition: none;
+  }
+}

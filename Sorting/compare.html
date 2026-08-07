@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorting Visualizer | Compare</title>
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/pages.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <div class="container nav-bar">
+          <a class="brand" href="./index.html">Sorting Visualizer</a>
+          <nav aria-label="Primary navigation" class="main-nav">
+            <a href="./index.html" class="nav-link">Home</a>
+            <a href="./visualizer.html" class="nav-link">Visualizer</a>
+            <a href="./compare.html" class="nav-link active">Compare</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="container page-content">
+        <section class="card compare-controls">
+          <div class="card-header">
+            <h1>Compare Algorithms</h1>
+            <p class="muted">Both algorithms receive identical starting arrays.</p>
+          </div>
+
+          <div class="form-grid compare-grid">
+            <label class="form-field">
+              <span>Algorithm A</span>
+              <select id="algorithm-a"></select>
+            </label>
+
+            <label class="form-field">
+              <span>Algorithm B</span>
+              <select id="algorithm-b"></select>
+            </label>
+
+            <label class="form-field">
+              <span>Array size</span>
+              <input id="compare-size" type="range" min="8" max="32" value="18" />
+            </label>
+
+            <label class="form-field">
+              <span>Animation speed</span>
+              <input id="compare-speed" type="range" min="20" max="300" value="120" />
+            </label>
+          </div>
+
+          <div class="button-row">
+            <button class="button button-primary" id="compare-btn">Run Comparison</button>
+            <button class="button button-secondary" id="compare-reset-btn">Reset</button>
+          </div>
+        </section>
+
+        <section class="compare-layout">
+          <div class="card compare-panel">
+            <div class="panel-heading">
+              <h2 id="panel-a-title">Algorithm A</h2>
+              <p id="panel-a-stats" class="muted">Waiting to run</p>
+            </div>
+            <div class="comparison-bars" id="compare-bars-a"></div>
+          </div>
+
+          <div class="card compare-panel">
+            <div class="panel-heading">
+              <h2 id="panel-b-title">Algorithm B</h2>
+              <p id="panel-b-stats" class="muted">Waiting to run</p>
+            </div>
+            <div class="comparison-bars" id="compare-bars-b"></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-content">
+          <p>Sorting Visualizer • Built with semantic HTML, CSS, and vanilla JavaScript</p>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="./js/pages/compare.js"></script>
+  </body>
+</html>

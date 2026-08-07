@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sorting Visualizer | Home</title>
+    <link rel="stylesheet" href="./css/variables.css" />
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+    <link rel="stylesheet" href="./css/pages.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="site-header">
+        <div class="container nav-bar">
+          <a class="brand" href="./index.html">Sorting Visualizer</a>
+          <nav aria-label="Primary navigation" class="main-nav">
+            <a href="./index.html" class="nav-link active">Home</a>
+            <a href="./visualizer.html" class="nav-link">Visualizer</a>
+            <a href="./compare.html" class="nav-link">Compare</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="container page-content">
+        <section class="hero-card card">
+          <div>
+            <p class="eyebrow">Algorithm Library</p>
+            <h1>Explore how sorting works.</h1>
+            <p class="hero-copy">
+              Compare five classic sorting algorithms through animated vertical bars, runtime complexity, and side-by-side behavior.
+            </p>
+          </div>
+          <div class="hero-actions">
+            <a class="button button-primary" href="./visualizer.html">Open Visualizer</a>
+            <a class="button button-secondary" href="./compare.html">Compare Algorithms</a>
+          </div>
+        </section>
+
+        <section class="dashboard-grid" aria-labelledby="algorithm-library-title">
+          <div class="section-heading">
+            <h2 id="algorithm-library-title">Algorithm Library</h2>
+          </div>
+          <div class="card-grid" id="algorithm-card-grid"></div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-content">
+          <p>Sorting Visualizer • Built with semantic HTML, CSS, and vanilla JavaScript</p>
+        </div>
+      </footer>
+    </div>
+
+    <script type="module" src="./js/pages/home.js"></script>
+  </body>
+</html>
